@@ -1,0 +1,83 @@
+.infoCard {
+  /* height: 78vh;
+  overflow-y: auto; */
+  margin-bottom: 1rem;
+  overflow-x: auto;
+}
+
+.infoCard::-webkit-scrollbar {
+  display: none;
+}
+
+.infoCard .infoCardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+}
+
+.infoCard .header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 50px;
+  cursor: pointer;
+}
+
+.infoCard .header .left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.infoCard .header .right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.infoCard .item {
+  display: flex;
+  min-height: 50px;
+  gap: 16px;
+  cursor: pointer;
+  align-items: center;
+}
+
+.infoCard .item .item-title {
+  white-space: nowrap;
+}
+
+.infoCard .item .actions {
+  display: none;
+}
+
+.infoCard .item:hover .actions {
+  display: flex;
+}
+
+.infoCard .userPhoto {
+  width: 135px;
+  border-radius: 8px;
+  height: 126px;
+}
+
+.infoCard .userPhoto img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+
+.infoCard .red-flag-field {
+  color: red;
+}
+
+@media only screen and (max-width: 600px) {
+  .infoCard {
+    height: auto !important;
+    /* overflow-y: auto; */
+  }
+}

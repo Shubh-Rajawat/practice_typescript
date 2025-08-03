@@ -1,0 +1,9 @@
+.card {
+  border: 0;
+  background-color: var(--rs-primary-5);
+}
+
+.card-header {
+  border-bottom: 0;
+  background-color: transparent;
+}

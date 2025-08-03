@@ -1,0 +1,196 @@
+.mapContainer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+  width: 100vw;
+  z-index: 400;
+}
+
+.mapContainer .mapLoader {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.open-street-map-container .legend {
+  position: absolute;
+  border-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 999;
+  padding: 1rem;
+  box-shadow: var(--box-shadow);
+}
+
+.open-street-map-container .legend .legend-item {
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
+}
+
+.leaflet-container {
+  border-radius: 5px;
+  height: 100%;
+  width: 100%;
+}
+
+.open-street-map-container .legend .legend-item .icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-right: 1rem;
+}
+
+.open-street-map-container .legend .legend-item .icon-container i {
+  color: var(--body-color-lighter);
+}
+
+.open-street-map-container .legend .legend-item span {
+  font-size: 13px;
+}
+
+.app-marker {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary-color);
+  color: var(--light-color);
+  font-weight: 600;
+  font-size: 9px;
+  border: 2px solid rgb(255, 255, 255);
+  box-shadow: var(--box-shadow);
+}
+
+.app-marker.red {
+  background-color: red !important;
+}
+
+.app-marker img {
+  width: 20px;
+  height: 20px;
+}
+
+.marker-cluster-custom {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+}
+
+.marker-cluster-child {
+  width: 40px;
+  height: 32px;
+  border-radius: 5px;
+  border: 3px solid rgb(255, 255, 255);
+  box-shadow: var(--box-shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--first-color);
+  position: relative;
+  border-top: 3px solid white;
+}
+
+.marker-cluster-child::after {
+  content: "";
+  position: absolute;
+  background-color: black;
+  height: 3px;
+  top: -5px;
+  right: 0;
+  left: 0;
+  width: 42px;
+  margin-left: -0.25rem;
+}
+
+.marker-cluster-child::before {
+  content: "";
+  position: absolute;
+  background-color: black;
+  height: 8px;
+  top: -10px;
+  right: 0;
+  left: 0;
+}
+
+.bin-marker i {
+  color: var(--body-color-lighter);
+  font-size: 25px;
+}
+
+.map-loading-data {
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  z-index: 999;
+  padding: 1rem;
+}
+
+.app-map-popup {
+  background-color: var(--light-color);
+  max-height: 50vh;
+  overflow-y: auto;
+  padding-right: 1rem;
+}
+
+.app-map-popup .item-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: 30px;
+}
+
+.app-map-popup .item-container .description {
+  max-width: 150px;
+  overflow-x: auto;
+}
+
+@media screen and (max-width: 767px) {
+  .legend-mobile-btn {
+  }
+
+  .legend {
+    display: none;
+    /* position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    justify-content: space-between;
+    flex-shrink: 1; */
+  }
+
+  .legend .legend-item {
+    display: block;
+  }
+}

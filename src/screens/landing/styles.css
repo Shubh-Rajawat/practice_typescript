@@ -1,0 +1,22 @@
+.lsection {
+  padding: 3rem;
+  background-color: var(--rs-primary-5);
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.faq {
+  padding: 3rem;
+  background-color: var(--rs-primary-5);
+  /* height: 70vh; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lsection img {
+  width: 80%;
+  height: auto;
+}

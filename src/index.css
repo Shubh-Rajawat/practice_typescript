@@ -1,0 +1,343 @@
+:root {
+  /* Brand Primary Colors based on #0D47A1 */
+  --primaryColor: #0D47A1;
+  --primaryColor50: #eff7fb;
+  --primaryColor100: #dbeffe;
+  --primaryColor200: #bfe2fd;
+  --primaryColor300: #93cffa;
+  --primaryColor400: #60b3f5;
+  --primaryColor500: #0D47A1;
+  --primaryColor600: #0d47a1;
+  --primaryColor700: #085b87;
+  --primaryColor800: #0c4970;
+  --primaryColor900: #103e5e;
+  
+  /* Updated color palette */
+  --primaryColor10: #eff7fb;
+  --light: #ffffff;
+  --danger: #dc2626;
+  --dangerLight: #fef2f2;
+  --success: #16a34a;
+  --successLight: #f0fdf4;
+  --warning: #d97706;
+  --warningLight: #fffbeb;
+  --info: #0ea5e9;
+  --infoLight: #f0f9ff;
+  
+  /* Neutral colors */
+  --gray50: #f9fafb;
+  --gray100: #f3f4f6;
+  --gray200: #e5e7eb;
+  --gray300: #d1d5db;
+  --gray400: #9ca3af;
+  --gray500: #6b7280;
+  --gray600: #4b5563;
+  --gray700: #374151;
+  --gray800: #1f2937;
+  --gray900: #111827;
+  
+  /* UI Colors */
+  --hover: var(--primaryColor50);
+  --border: var(--gray200);
+  --borderDark: var(--gray300);
+  --infoColor: var(--infoLight);
+  --infoColor150: var(--gray700);
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  
+  --dropdownShadow: var(--shadow-lg);
+  --cardShadow: var(--shadow-md);
+}
+
+@font-face {
+  font-family: font-regular;
+  src: url("/fonts/Nunito-Regular.ttf");
+}
+
+@font-face {
+  font-family: font-bold;
+  src: url("/fonts/Nunito-Bold.ttf");
+}
+
+@font-face {
+  font-family: font-light;
+  src: url("/fonts/Nunito-Light.ttf");
+}
+
+@font-face {
+  font-family: font-medium;
+  src: url("/fonts/Nunito-Medium.ttf");
+}
+
+@font-face {
+  font-family: second-font-bold;
+  src: url("/fonts/MontaguSlab-Bold.ttf");
+}
+
+@font-face {
+  font-family: second-font-regular;
+  src: url("/fonts/MontaguSlab-regular.ttf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "font-regular", -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.rs-table-cell-header .rs-table-cell-content {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray700);
+}
+
+/* Improved Typography Hierarchy */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "font-bold", sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 1rem 0;
+  color: var(--gray900);
+}
+
+h1 {
+  font-size: 2.25rem; /* 36px */
+}
+
+h2 {
+  font-size: 1.875rem; /* 30px */
+}
+
+h3 {
+  font-size: 1.5rem; /* 24px */
+}
+
+h4 {
+  font-size: 1.25rem; /* 20px */
+}
+
+h5 {
+  font-size: 1.125rem; /* 18px */
+}
+
+h6 {
+  font-size: 1rem; /* 16px */
+}
+
+p {
+  font-family: "font-regular", sans-serif;
+  margin: 0 0 1rem 0;
+  line-height: 1.6;
+  color: var(--gray700);
+}
+
+a {
+  text-decoration: none;
+  color: var(--primaryColor);
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primaryColor700);
+  text-decoration: underline;
+}
+
+label {
+  color: var(--gray700);
+  font-weight: 500;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+/* Utility Classes */
+.textPrimary {
+  color: var(--primaryColor) !important;
+}
+
+.textSecondary {
+  color: var(--gray600) !important;
+}
+
+.textMuted {
+  color: var(--gray500) !important;
+}
+
+.textBold {
+  font-family: "font-bold", sans-serif;
+  font-weight: 700;
+}
+
+.textMedium {
+  font-family: "font-medium", sans-serif;
+  font-weight: 500;
+}
+
+.textLight {
+  font-family: "font-light", sans-serif;
+  font-weight: 300;
+}
+
+.textSecondFontBold {
+  font-family: "second-font-bold", sans-serif;
+  font-weight: 700;
+}
+
+.textSecondFontRegular {
+  font-family: "second-font-regular", sans-serif;
+}
+
+.textDanger {
+  color: var(--danger) !important;
+}
+
+.textSuccess {
+  color: var(--success) !important;
+}
+
+.textWarning {
+  color: var(--warning) !important;
+}
+
+.textInfo {
+  color: var(--info) !important;
+}
+
+/* Spacing utilities */
+.mt-1 { margin-top: 0.25rem; }
+.mt-2 { margin-top: 0.5rem; }
+.mt-3 { margin-top: 0.75rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-5 { margin-top: 1.25rem; }
+.mt-6 { margin-top: 1.5rem; }
+
+.mb-1 { margin-bottom: 0.25rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-3 { margin-bottom: 0.75rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-5 { margin-bottom: 1.25rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+
+.p-1 { padding: 0.25rem; }
+.p-2 { padding: 0.5rem; }
+.p-3 { padding: 0.75rem; }
+.p-4 { padding: 1rem; }
+.p-5 { padding: 1.25rem; }
+.p-6 { padding: 1.5rem; }
+
+.fontSize18 {
+  font-size: 1rem;
+  font-size: clamp(1rem, -0.9230769230769231rem + 8.205128205128204vw, 1rem);
+}
+
+.muted {
+  opacity: 0.8;
+}
+
+.rs-table-cell-content {
+  color: var(--text-color);
+}
+
+.rs-nav-item.rs-nav-item-active {
+  border-radius: 0;
+}
+
+.rs-heading {
+  color: var(--text-color);
+}
+
+.card-body {
+  background-color: transparent !important;
+}
+
+.rs-picker-default .rs-btn,
+.rs-picker-default .rs-picker-toggle,
+.rs-picker-input .rs-btn,
+.rs-picker-input .rs-picker-toggle {
+  background-color: transparent !important;
+}
+
+.hover {
+  cursor: pointer;
+}
+
+.textDecoration:hover {
+  text-decoration: underline;
+}
+
+.rs-tabs {
+  width: auto !important;
+}
+
+.centerBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.imageContainer {
+  width: 100px;
+  height: 100px;
+  display: flex;
+}
+
+.imageContainer img {
+  aspect-ratio: 3/2;
+  object-fit: contain;
+  width: 80%;
+}
+
+.rs-panel {
+  border-radius: 14px;
+  /* z-index: 1; */
+}
+
+@media print {
+  html,
+  body {
+    height: 100vh; /* Use 100% here to support printing more than a single page*/
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .noPrint {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+}

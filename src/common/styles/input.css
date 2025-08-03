@@ -1,0 +1,118 @@
+/* Modern Input Styles */
+.input-container {
+  margin-bottom: 1rem;
+}
+
+.inputLabel {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: var(--gray700);
+}
+
+.input {
+  position: relative;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  background-color: var(--light);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.input:hover {
+  border-color: var(--gray300);
+}
+
+.input:focus-within {
+  border-color: #0D47A1 !important;
+  box-shadow: 0 0 0 3px #eff7fb !important;
+}
+
+.input.error {
+  border-color: var(--danger) !important;
+  box-shadow: 0 0 0 3px var(--dangerLight) !important;
+}
+
+.input .form-control,
+.input .rs-input {
+  border: none !important;
+  outline: none !important;
+  flex: 1;
+  background-color: transparent !important;
+  font-size: 0.875rem;
+  color: var(--gray900);
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+.input .form-control::placeholder,
+.input .rs-input::placeholder {
+  color: var(--gray400);
+  font-size: 0.875rem;
+}
+
+.input .form-control:focus,
+.input .rs-input:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.inputLeftContainer,
+.inputRightContainer {
+  display: flex;
+  align-items: center;
+  color: var(--gray500);
+  font-size: 1rem;
+}
+
+.inputRightContainer {
+  cursor: pointer;
+}
+
+.inputHelperText {
+  margin-top: 0.375rem;
+  font-size: 0.75rem;
+  color: var(--gray500);
+}
+
+.errorContainer {
+  margin-top: 0.375rem;
+  font-size: 0.75rem;
+  color: var(--danger);
+}
+
+/* Disabled state */
+.input:has(.form-control:disabled),
+.input:has(.rs-input:disabled) {
+  background-color: var(--gray50);
+  border-color: var(--gray200);
+  cursor: not-allowed;
+}
+
+.input:has(.form-control:disabled) .form-control,
+.input:has(.rs-input:disabled) .rs-input {
+  color: var(--gray400);
+  cursor: not-allowed;
+}
+
+/* Dark theme support */
+.rs-theme-dark .input {
+  background-color: var(--gray800);
+  border-color: var(--gray600);
+}
+
+.rs-theme-dark .input .form-control,
+.rs-theme-dark .input .rs-input {
+  color: var(--gray100);
+}
+
+.rs-theme-dark .input:focus-within {
+  border-color: #0D47A1;
+  box-shadow: 0 0 0 3px rgba(8, 142, 206, 0.1);
+}

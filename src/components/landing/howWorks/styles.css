@@ -1,0 +1,17 @@
+.hcard-item {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.hcard-item .icon-container {
+  background-color: var(--rs-primary-500);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--rs-primary-5);
+}

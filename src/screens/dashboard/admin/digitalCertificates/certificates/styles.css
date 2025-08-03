@@ -1,0 +1,315 @@
+.certificates-container {
+  padding: 1.5rem;
+  background: #f8f9fa;
+  min-height: calc(100vh - 64px);
+}
+
+.digital-certificates-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 0;
+}
+
+.digital-certificates-header {
+  background: linear-gradient(135deg, #0D47A1 0%, #0D47A1 100%);
+  color: white;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.digital-certificates-header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.digital-certificates-title-section {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.digital-certificates-icon-wrapper {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+}
+
+.digital-certificates-title-group {
+  flex: 1;
+}
+
+.digital-certificates-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.digital-certificates-subtitle {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.digital-certificates-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem 2rem;
+}
+
+.digital-certificates-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.digital-certificates-card-header {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 2rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.card-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 0.5rem 0;
+}
+
+.card-description {
+  color: #6c757d;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.digital-certificates-card-body {
+  padding: 2rem;
+}
+
+.digital-certificates-filters {
+  margin-bottom: 2rem;
+}
+
+.primary-button {
+  background: rgba(8,142,206,0.9) !important;
+  color: white !important;
+}
+
+.ghost-button {
+  color: #0D47A1 !important;
+}
+
+.stats-badge {
+  padding: 8px 16px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.stats-badge-text {
+  color: white;
+  font-size: 12px;
+}
+
+.header-panel {
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #0D47A1 0%, #0fa8e8 100%);
+  border: none;
+  border-radius: 12px;
+}
+
+.controls-panel {
+  margin-bottom: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  overflow: unset !important;
+}
+
+
+.list-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.table-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.table-cell-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.type-text {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.user-text {
+  color: #2c3e50;
+}
+
+.date-text {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.action-button {
+  padding: 4px !important;
+  font-size: 1.1rem !important;
+}
+
+.action-button:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.signature-form-container {
+  max-height: 80vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.signature-form-header {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #078ece 0%, #0a9df0 100%);
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.signature-form-content {
+  flex: 1;
+  overflow: auto;
+  padding: 1.5rem;
+  background: #f8f9fa;
+}
+
+.signature-form-info {
+  padding: 12px 16px;
+  background: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.signature-form-info-title {
+  font-weight: 500;
+  color: #1890ff;
+  margin-bottom: 8px;
+}
+
+.signature-form-info-text {
+  font-size: 13px;
+  color: #666;
+}
+
+.signature-form-footer {
+  padding: 1rem 1.5rem;
+  background: white;
+  border-top: 1px solid #e5e5e5;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.signature-preview {
+  max-width: 200px;
+  max-height: 100px;
+  border-radius: 4px;
+}
+
+.signature-preview-container {
+  margin-top: 8px;
+}
+
+.signature-file-info {
+  padding: 8px 12px;
+  background: #f0f8ff;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.signature-type-select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.signature-form-error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+@media (max-width: 1024px) {
+  .digital-certificates-header-content,
+  .digital-certificates-content {
+    padding: 0 1rem;
+  }
+  .digital-certificates-card-body {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .digital-certificates-title {
+    font-size: 2rem;
+  }
+  .digital-certificates-header {
+    padding: 1.5rem 0;
+  }
+  .digital-certificates-card-header {
+    padding: 1.5rem;
+  }
+  .digital-certificates-card-body {
+    padding: 1rem;
+  }
+   .controls-panel {
+  padding: 0;
+}
+.rs-panel-body{
+  padding: 5px !important;
+}
+}
+
+@media (max-width: 480px) {
+  .digital-certificates-title-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+    margin: auto;
+  }
+  .digital-certificates-title {
+    font-size: 1.5rem;
+  }
+  .card-title {
+    font-size: 1.25rem;
+  }
+  .certificates-container {
+  padding: 0;
+}
+} 
+

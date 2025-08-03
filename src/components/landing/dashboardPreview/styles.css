@@ -1,0 +1,25 @@
+.dashboardPreview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: -200px;
+}
+
+.dashboardPreview img {
+  aspect-ratio: 3/2;
+  object-fit: contain;
+  width: 80%;
+}
+
+@media only screen and (max-width: 600px) {
+  .dashboardPreview {
+    /* margin-bottom: -250px; */
+    margin-bottom: 0;
+  }
+
+  .dashboardPreview img {
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    width: 120%;
+  }
+}

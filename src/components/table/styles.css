@@ -1,0 +1,32 @@
+.full-width {
+  width: 100% !important;
+}
+
+.full-width .rs-table {
+  width: 100% !important;
+}
+
+.full-width .rs-table-body {
+  width: 100% !important;
+}
+
+.full-width .rs-table-header {
+  width: 100% !important;
+}
+
+/* Ensure table cells use available space */
+.full-width .rs-table-cell {
+  flex: 1;
+}
+
+/* Make table responsive */
+.full-width .rs-table-container {
+  width: 100% !important;
+  overflow-x: auto;
+}
+
+/* Ensure tables in containers use full width */
+div[style*="margin"] .full-width,
+div[style*="padding"] .full-width {
+  width: 100% !important;
+}

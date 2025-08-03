@@ -1,0 +1,36 @@
+export type WithoutIdentityType = {
+  firstName: string;
+  lastName: string;
+  phoneNumber: string;
+  email: string;
+  gender: string;
+  maritalStatus: string;
+  province?: string;
+  district?: string;
+  sector?: string;
+  cell?: string;
+  village?: string;
+  middleName?: string;
+  dob: string;
+  referalName?: string;
+  referalPhoneNumber?: string;
+  referalNid?: string;
+  country: string;
+  address?: string;
+  supportingDocuments?: {
+    name: string;
+    url: string;
+  };
+  applicantCategory: string;
+  placeOfBirth: string;
+  countryOfDomicile: string;
+  nationality: string;
+  fatherNames: string;
+  motherNames: string;
+  spouse: string;
+  typeOfRwandanNationality?: string;
+  otherNationality?: string;
+  motherIDNumber?: string;
+  fatherIDNumber?: string;
+  dialCode?: string;
+};

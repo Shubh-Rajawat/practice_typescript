@@ -1,0 +1,24 @@
+/* .rs-modal-content {
+  padding: 0 !important;
+} */
+
+/* .modal-header { */
+/* background-color: var(--bg-color); */
+/* } */
+
+/* .modal-body {
+  border-radius: 0;
+} */
+
+/* .modal-footer {
+  padding-right: 1rem !important;
+  background-color: var(--bg-color);
+} */
+
+.rs-modal-header {
+  margin-bottom: 2rem;
+}
+
+/* .rs-modal-content {
+  padding: 0 !important;
+} */

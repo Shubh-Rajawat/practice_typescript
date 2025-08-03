@@ -1,0 +1,110 @@
+.nav-tabs {
+  margin-bottom: 1rem !important;
+}
+.tab {
+  border-bottom: 2px solid #e5e7eb; /* gray-200 */
+  margin-top: 0;
+  display: flex;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+  padding-bottom: 0;
+  margin-bottom: 16px;
+}
+
+.tab::-webkit-scrollbar {
+  display: none;
+}
+.tab .nav-item .nav-link.active{
+  background-color:#0D47A1 !important;
+}
+.tab .nav-item button,
+.tab .nav-item {
+  color: var(--text-color);
+}
+
+.nav-tabs .nav-link {
+  border: 0;
+  border-radius: 0;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+  opacity: 0.7;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tab .nav-link {
+  color: #2563eb; /* blue-600 */
+  background: #e0e7ff; /* blue-100 */
+  border-radius: 8px 8px 0 0;
+  margin-right: 8px;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+  border: none;
+  padding: 10px 24px;
+}
+
+.tab .nav-link.active,
+.tab .nav-link:focus,
+.tab .nav-link:active {
+  background: #2563eb; /* blue-600 */
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.08);
+}
+
+.tab .nav-link:hover:not(.active) {
+  background: #c7d2fe; /* blue-200 */
+  color: #1e40af; /* blue-800 */
+}
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+  border: 0;
+  border-radius: 0;
+  opacity: 1;
+}
+
+.nav-tabs .nav-link.active {
+  opacity: 1;
+  border-bottom: 3px solid var(--primary-color);
+  background-color: transparent;
+  color: var(--primary-color);
+}
+
+/* .tab-content > .tab-pane {
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+.tab-content > .tab-pane.active {
+  height: auto;
+}  */
+
+.form-check-input[type="checkbox"] {
+  width: 22px !important;
+  height: 22px !important;
+  margin-right: 12px;
+  border-radius: 4px;
+  border: 2px solid #b0b0b0;
+  background-color: #fff;
+  background-size: 70% 70%;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-check-input[type="checkbox"]:checked {
+  background-color: #0D47A1 !important;
+  border-color: #0D47A1;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='%23fff' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+  background-size: 70% 70%;
+}
+
+.form-check-input[type="checkbox"]:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #b6d4fe;
+}

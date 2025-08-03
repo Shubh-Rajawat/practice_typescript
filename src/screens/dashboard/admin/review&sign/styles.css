@@ -1,0 +1,232 @@
+:root {
+  --primary-color: #0994DB;
+  --primary-dark: #0077B6;
+  --primary-light: #4DB5FF;
+  --font-family: -apple-system, "system-ui", Arial, Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", STXihei, sans-serif;
+}
+
+.review-request-container .header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  min-height: 60px;
+  margin-bottom: 1.5rem;
+}
+
+.review-request-container .review-item-profile-item {
+  display: flex;
+  min-height: 30px;
+}
+
+.review-request-container .title-name {
+  margin-right: 1rem;
+  width: 150px;
+}
+
+.review-request-container .appointment-view {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.review-request-container .appointment-view .appointment-info {
+  margin-right: 1rem;
+}
+
+.review-request-container .document-view {
+  margin-top: 1.5rem;
+}
+
+/* Document Viewer Styles */
+.document-viewer-container {
+  padding: 0;
+}
+
+.document-viewer-container .document-view {
+  margin-top: 0;
+}
+
+.document-viewer-container .document-view iframe {
+  border-radius: 8px;
+}
+
+/* Modern Card Styles */
+.review-request-container .rs-panel {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+}
+
+.review-request-container .rs-panel-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Font Family Overrides */
+.review-request-container,
+.document-viewer-container {
+  font-family: var(--font-family);
+}
+
+.review-request-container .rs-text,
+.document-viewer-container .rs-text {
+  font-family: var(--font-family) !important;
+}
+
+.review-request-container .rs-heading,
+.document-viewer-container .rs-heading {
+  font-family: var(--font-family) !important;
+}
+
+.review-request-container .rs-tag,
+.document-viewer-container .rs-tag {
+  font-family: var(--font-family) !important;
+}
+
+/* Button Styles */
+.review-request-container .rs-btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  font-family: var(--font-family);
+}
+
+.review-request-container .rs-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Primary Color Button Overrides */
+.review-request-container .rs-btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.review-request-container .rs-btn-primary:hover {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+/* Table Styles */
+.review-request-container .rs-table {
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: var(--font-family);
+}
+
+.review-request-container .rs-table-header {
+  background: #f8f9fa;
+}
+
+.review-request-container .rs-table-cell {
+  font-family: var(--font-family);
+}
+
+/* Tag Styles */
+.review-request-container .rs-tag {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Primary Color Tag Overrides */
+.review-request-container .rs-tag-blue {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Icon Button Styles */
+.review-request-container .rs-icon-btn {
+  color: var(--primary-color);
+}
+
+.review-request-container .rs-icon-btn:hover {
+  background-color: rgba(9, 148, 219, 0.1);
+}
+
+/* Modal Styles */
+.review-request-container .rs-modal,
+.document-viewer-container .rs-modal {
+  font-family: var(--font-family);
+}
+
+.review-request-container .rs-modal-title,
+.document-viewer-container .rs-modal-title {
+  font-family: var(--font-family) !important;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+/* Signature Drawing Canvas Styles */
+.signature-canvas {
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  cursor: crosshair;
+  background-color: #fff;
+  transition: border-color 0.2s ease;
+}
+
+.signature-canvas:hover {
+  border-color: var(--primary-color);
+}
+
+.signature-canvas:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+/* Signature Preview Styles */
+.signature-preview {
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #fff;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+/* Tab Styles */
+.review-request-container .rs-tabs,
+.document-viewer-container .rs-tabs {
+  font-family: var(--font-family);
+}
+
+.review-request-container .rs-tab,
+.document-viewer-container .rs-tab {
+  font-family: var(--font-family) !important;
+  font-weight: 600;
+}
+
+/* Message Styles */
+.review-request-container .rs-message,
+.document-viewer-container .rs-message {
+  font-family: var(--font-family);
+  border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .review-request-container .header {
+    /* flex-direction: column; */
+    /* gap: 1rem; */
+    /* text-align: center; */
+  }
+  
+  .review-request-container .appointment-view {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .document-viewer-container .document-view iframe {
+    height: 400px;
+  }
+  
+  .signature-canvas {
+    width: 100% !important;
+    height: 120px !important;
+  }
+}

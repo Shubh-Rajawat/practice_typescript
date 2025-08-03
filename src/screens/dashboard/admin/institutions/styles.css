@@ -1,0 +1,134 @@
+.institutions-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 0;
+}
+
+.institutions-header {
+  background: linear-gradient(135deg, #0D47A1 0%, #0D47A1 100%);
+  color: white;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.institutions-header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.institutions-title-section {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.institutions-icon-wrapper {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+}
+
+.institutions-title-group {
+  flex: 1;
+}
+
+.institutions-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.institutions-subtitle {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.institutions-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem 2rem;
+}
+
+.institutions-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.institutions-card-header {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 2rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.card-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 0.5rem 0;
+}
+
+.card-description {
+  color: #6c757d;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.institutions-card-body {
+  padding: 2rem;
+}
+
+.institutions-filters {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .institutions-header-content,
+  .institutions-content {
+    padding: 0 1rem;
+  }
+  .institutions-card-body {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .institutions-title {
+    font-size: 2rem;
+  }
+  .institutions-header {
+    padding: 1.5rem 0;
+  }
+  .institutions-card-header {
+    padding: 1.5rem;
+  }
+  .institutions-card-body {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .institutions-title-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  .institutions-title {
+    font-size: 1.5rem;
+  }
+  .card-title {
+    font-size: 1.25rem;
+  }
+} 

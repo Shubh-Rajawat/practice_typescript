@@ -1,0 +1,92 @@
+.video-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-waiting {
+  background-color: var(--rs-gray-800);
+  height: 400px;
+  border-radius: 16px;
+}
+
+.video-waiting .video {
+  height: 400px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.video-waiting-info {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.video-waiting-info button {
+  min-width: 60%;
+  margin-bottom: 1rem;
+}
+
+.joined-room {
+  overflow: auto;
+  height: 100vh;
+  background-color: var(--rs-gray-900);
+}
+
+.joined-room .video-video {
+  overflow: hidden;
+  /* flex: 1; */
+}
+
+.joined-room .video-container {
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  overflow-y: auto;
+  overflow-x: auto;
+  flex-direction: column;
+  flex: 1;
+  flex-wrap: nowrap;
+}
+
+.my-room-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--rs-gray-800);
+  display: flex;
+  overflow-y: hidden;
+  position: relative;
+}
+
+.my-room-container .action-bottom-button {
+  min-height: 20%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right-requirements {
+  background-color: white;
+  height: 100vh;
+  overflow-y: auto;
+  width: 300px;
+  position: absolute;
+  right: 0;
+  display: none;
+}
+
+.top-video-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 1.5rem;
+  right: 0;
+}

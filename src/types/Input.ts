@@ -1,0 +1,37 @@
+import React from "react";
+
+export type InputType = {
+  label?: React.ReactNode;
+  required?: boolean;
+  onChange?: (value: any) => void;
+  value?: string;
+  error?: string;
+  placeholder?: string;
+  type?: string;
+  name: string;
+  leftIcon?: string;
+  rightIcon?: string;
+  handleShowPassword?: () => void;
+  helperText?: string;
+  rightContent?: React.ReactNode;
+  maxLength?: number;
+  min?: string | number;
+  styleType?: string;
+  inputStyles?: React.CSSProperties;
+  containerStyles?: React.CSSProperties;
+  autoFocus?: boolean;
+  autoComplete?: string;
+  helperContent?: React.ReactNode;
+  labelRightContent?: React.ReactNode;
+  max?: number | string;
+  disabled?: boolean;
+  isMulti?: boolean;
+  className?: string;
+  testId?: string;
+  accept?: string;
+  step?: number | string;
+  as?: any;
+  rows?: number;
+  leftText?: string;
+  inputType?: string;
+};

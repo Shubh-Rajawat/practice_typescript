@@ -1,0 +1,22 @@
+services:
+  sdiddevfrontend:
+    build:
+      context: .
+      args:
+        VITE_NODE_ENV: ${VITE_NODE_ENV}
+        VITE_APP_NAME: ${VITE_APP_NAME}
+        VITE_CLIENT: ${VITE_CLIENT}
+        VITE_DEVELOPMENT_API: ${VITE_DEVELOPMENT_API}
+        VITE_API_KEY: ${VITE_API_KEY}
+        VITE_API_SECRET_KEY: ${VITE_API_SECRET_KEY}
+        VITE_TEST_API: ${VITE_TEST_API}
+    ports:
+      - "5173:5173"
+    environment: 
+      VITE_NODE_ENV: ${VITE_NODE_ENV}
+      VITE_APP_NAME: ${VITE_APP_NAME}
+      VITE_CLIENT: ${VITE_CLIENT}
+      VITE_DEVELOPMENT_API: ${VITE_DEVELOPMENT_API}
+      VITE_API_KEY: ${VITE_API_KEY}
+      VITE_API_SECRET_KEY: ${VITE_API_SECRET_KEY}
+      VITE_TEST_API: ${VITE_TEST_API}

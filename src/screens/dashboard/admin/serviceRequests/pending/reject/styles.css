@@ -1,0 +1,9 @@
+.list-certificate-item {
+  display: flex;
+  align-items: center;
+  min-height: 80px;
+}
+
+.list-certificate-item img {
+  width: 40px !important;
+}

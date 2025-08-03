@@ -1,0 +1,92 @@
+/* Sidebar Navigation Hover Effects */
+.sidebar-nav-hover:hover {
+  background-color: #f9fafb !important;
+  color: #374151 !important;
+}
+
+.sidebar-nav-hover:hover .material-symbols-outlined {
+  color: #374151 !important;
+}
+
+.sidebar-submenu-hover:hover {
+  background-color: #f9fafb !important;
+  color: #374151 !important;
+}
+
+/* Active state styling */
+.sidebar-nav-hover.text-primary {
+  background-color: #eff6ff !important;
+  border-right: 2px solid #0D47A1 !important;
+}
+
+.sidebar-submenu-hover.text-primary {
+  background-color: #eff6ff !important;
+  border-right: 2px solid #0D47A1 !important;
+}
+
+/* RSuite Overrides */
+.rs-nav-item {
+  margin: 0 !important;
+  padding: 0
+}
+
+a.rs-sidenav-item.rs-sidenav-item-active {
+  padding: 0 !important;
+}
+
+a.rs-sidenav-item {
+  padding: 0 !important;
+}
+
+.rs-sidenav-nav .rs-sidenav-item {
+  padding: 0
+}
+
+.rs-nav-item-content {
+  padding: 0 !important;
+  border-radius: 8px !important;
+}
+
+.rs-nav-menu-title {
+  padding: 0 !important;
+}
+
+.rs-nav-menu-body {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.rs-nav-menu-item {
+  padding: 0 !important;
+}
+
+/* Focus states for accessibility */
+.sidebar-nav-hover:focus,
+.sidebar-submenu-hover:focus {
+  outline: 2px solid #0D47A1;
+  outline-offset: 2px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  #sidebar.position-fixed {
+    height: 100vh !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+  }
+  .rs-sidenav-nav .rs-sidenav-item {
+    padding: 0
+  }
+}
+
+/* Smooth transitions */
+.sidebar-nav-hover,
+.sidebar-submenu-hover {
+  transition: all 0.2s ease !important;
+}
+
+/* Section headers */
+.text-uppercase {
+  font-weight: 600 !important;
+}
+
+

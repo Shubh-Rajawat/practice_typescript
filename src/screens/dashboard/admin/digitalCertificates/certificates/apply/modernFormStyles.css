@@ -1,0 +1,97 @@
+.digital-main-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 0;
+}
+.digital-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  max-width: 700px;
+  width: 100%;
+  overflow: hidden;
+}
+.digital-card-header {
+  background: linear-gradient(135deg, #0D47A1 0%, #667eea 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.digital-icon {
+  font-size: 2.5rem;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  padding: 1rem;
+}
+.digital-card-body {
+  padding: 2rem;
+}
+.digital-form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.digital-form-certificate-info {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+}
+.digital-form-certificate-info img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(38, 150, 190, 0.08);
+}
+.digital-form-fields {
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(38, 150, 190, 0.06);
+}
+.form-group {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #0D47A1;
+}
+.digital-input {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+.form-error {
+  color: #d32f2f;
+  font-size: 0.95rem;
+  margin-top: 0.2rem;
+}
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+@media (max-width: 768px) {
+  .digital-card-header, .digital-card-body {
+    padding: 1rem;
+  }
+  .digital-form-fields {
+    padding: 1rem;
+  }
+} 

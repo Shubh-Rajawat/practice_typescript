@@ -1,0 +1,34 @@
+.card-count-container {
+  border-top-width: 3px;
+  border-top-style: solid;
+  background-color: var(--rs-primary-5);
+  box-shadow: var(--card-shadow);
+}
+
+.card-count-container .card-body {
+  display: flex;
+  min-height: 112px;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.card-count-container .card-count-icon-container {
+  width: 34px;
+  height: 34px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-count-container .card-count-icon-container span {
+  color: var(--light);
+}
+
+.card-count-container .card-count-content {
+  flex: 1;
+}
+
+.card-count-container .card-count-content .count {
+  margin-bottom: 0.5rem;
+}

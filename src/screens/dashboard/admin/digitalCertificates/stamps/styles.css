@@ -1,0 +1,42 @@
+.digital-main-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 0;
+}
+.digital-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  max-width: 1100px;
+  width: 100%;
+  overflow: hidden;
+}
+.digital-card-header {
+  background: linear-gradient(135deg, #0D47A1 0%, #0fa8e8 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.digital-icon {
+  font-size: 2.5rem;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  padding: 1rem;
+}
+.digital-card-body {
+  padding: 2rem;
+}
+.digital-filters {
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.digital-list {
+  width: 100%;
+} 

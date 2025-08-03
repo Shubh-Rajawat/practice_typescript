@@ -1,0 +1,41 @@
+# Deploy the frontend via Docker Container
+
+stages:
+  - build
+  - deploy
+
+variables:
+  TAG_LATEST: $CI_REGISTRY_IMAGE/$CI_COMMIT_REF_NAME:latest
+  TAG_COMMIT: $CI_REGISTRY_IMAGE/$CI_COMMIT_REF_NAME:$CI_COMMIT_SHORT_SHA
+
+build:
+  image: docker:cli
+  stage: build
+  only:
+    - main
+  services:
+    - docker:dind
+  before_script:
+    - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" $CI_REGISTRY
+  script:
+    - docker build -t $TAG_COMMIT -t $TAG_LATEST .
+    - docker push $TAG_COMMIT
+    - docker push $TAG_LATEST
+
+deploy:
+  stage: deploy
+  tags:
+    - sdiddev
+  only:
+    - main
+  needs:
+    - build
+  environment:
+    name: development
+    url: https://nss.dev.minijust.gov.rw/
+  before_script:
+    - docker login -u gitlab-ci-token -p $CI_JOB_TOKEN $CI_REGISTRY
+  script:
+    - docker pull $TAG_COMMIT
+    - docker compose -p minijust-dev-frontend down || true
+    - docker compose -p minijust-dev-frontend -f compose.yaml -f development-compose.yaml up -d

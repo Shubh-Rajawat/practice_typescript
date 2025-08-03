@@ -1,0 +1,4 @@
+services:
+  sdiddevfrontend:
+    image: ${TAG_COMMIT}
+    restart: always
